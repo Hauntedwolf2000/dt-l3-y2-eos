@@ -1,0 +1,31 @@
+# Design Studio
+
+Year 2 Design Thinking · Level 3 · End of Skill assessment
+
+Open index.html in a browser. Music, fonts, illustrations and scripts work offline.
+Use the sound button for audio, the light bulb for a gesture demonstration and the circular arrow to restart.
+
+Every answer adds a detail to the Stride prototype. Its six modules progress through Sketch, Wireframe, Mock-up, Prototype and Launch-ready.
+Progress measures completion. Scores appear only after you confirm submission.
+
+| Stage | Subject | Interactions |
+|---|---|---|
+| Empathise | Empathy Mapping: Mapping User Needs | switches, slider, pin |
+| Define | Game Design Principles: Engaging Board Games | thumbs, carousel, stamp |
+| Ideate | From Spark to Structure: The Journey of Product Design | tabs, hold, padlock |
+| Iterate | Efficient Design: Iterative and Collaborative Thinking | ballot, chat, connect |
+| Prototype | Creative Solutions: Design in Wearable Tech | dropdown, swipe, bars |
+| Test | Product Testing: Methods, Techniques, and Key Parameters | stairs, drop, bin |
+
+The 18 single-answer questions are from L3DT YOL2, EoS rows. A seeded shuffle gives each answer position six correct choices. Read for five seconds, or eight for questions over 85 characters. Tap, drag or use keys 1–3 to choose. Back lets you revise an answer up to final submission.
+
+Each group awards 4 points for Recall/Understand, 6 for Application and 10 for HOTS. There are 120 points in all.
+
+| Score | Reward |
+|---|---|
+| Below 50% | Design Intern |
+| 50% to under 70% | Junior Designer |
+| 70% to under 85% | Product Designer |
+| 85% or higher | Design Lead |
+
+Listen uses the browser’s speech synthesizer when available. There are no recorded voice files.
