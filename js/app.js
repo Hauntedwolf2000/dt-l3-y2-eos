@@ -328,6 +328,7 @@ function refresh(){
    Level 2 has recorded clips: vo/<clip id>.mp3 (made from narration.js). Level 3 has none; its Listen button uses the browser voice. */
 let clip=null;const noClip={};
 function browserSpeak(text){
+  return; /* Level 3 has no voice-over */
   if(!("speechSynthesis" in window))return;
   const u=new SpeechSynthesisUtterance(text);
   u.lang="en-GB";u.rate=.92;
